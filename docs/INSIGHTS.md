@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-03 08:20 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-04 15:43 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -41,7 +41,7 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 | Rome (FCO) | Sep | 74.5 | 80% | good fares |
 | Rio de Janeiro (GIG) | Aug | 69.8 | 80% | few holiday spikes |
 | Hong Kong (HKG) | Nov | 70.9 | 80% | good fares |
-| Tokyo (HND) | Jun | 80.5 | 100% | few holiday spikes |
+| Tokyo (HND) | Jun | 80.6 | 100% | few holiday spikes |
 | Honolulu (HNL) | Sep | 82.6 | 80% | good fares |
 | Istanbul (IST) | Sep | 73.7 | 80% | few holiday spikes |
 | New York (JFK) | Aug | 84.6 | 100% | good fares |
@@ -70,7 +70,7 @@ Which signals are backed by real data vs. a neutral model default, per destinati
 | Buenos Aires (EZE) | ● | ○ | ● | ● | ● | ○ | 68% |
 | Rome (FCO) | ● | ○ | ● | ● | ● | ● | 80% |
 | Rio de Janeiro (GIG) | ● | ○ | ● | ● | ● | ● | 79% |
-| Hong Kong (HKG) | ● | ○ | ● | ● | ● | ● | 79% |
+| Hong Kong (HKG) | ● | ○ | ● | ● | ● | ● | 80% |
 | Tokyo (HND) | ● | ● | ● | ● | ● | ● | 100% |
 | Honolulu (HNL) | ● | ○ | ● | ● | ● | ● | 76% |
 | Istanbul (IST) | ● | ○ | ● | ● | ● | ● | 80% |
