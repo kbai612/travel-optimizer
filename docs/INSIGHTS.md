@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-07 20:26 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-08 19:18 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -17,8 +17,8 @@ An external check: for each destination, the model's monthly scores are compared
 | Bangkok (BKK) | cool, dry season | 74.7 | 73.0 | +1.7 | Jan ✅ |
 | Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.5 | 59.8 | +3.7 | Jan ✅ |
 | Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 66.8 | 63.1 | +3.6 | Aug ✅ |
-| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.0 | 71.8 | -0.8 | Jun ≈ |
-| New York (JFK) | late spring & crisp autumn | 72.1 | 66.2 | +5.9 | Aug ≈ |
+| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.0 | 71.8 | -0.7 | Jun ≈ |
+| New York (JFK) | late spring & crisp autumn | 72.1 | 66.3 | +5.8 | Aug ≈ |
 | Reykjavik (KEF) | the short Icelandic summer | 71.4 | 60.4 | +11.0 | Jul ✅ |
 | Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 75.0 | +0.3 | Jan ✗ |
 | Sydney (SYD) | late summer, autumn & spring | 76.9 | 72.9 | +4.0 | Feb ✅ |
