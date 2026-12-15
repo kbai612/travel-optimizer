@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-13 22:29 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-15 02:12 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -14,11 +14,11 @@ An external check: for each destination, the model's monthly scores are compared
 
 | Destination | Recommended window | Rec. avg | Off-season avg | Margin | Peak month |
 |---|---|---:|---:|---:|---|
-| Bangkok (BKK) | cool, dry season | 74.5 | 73.3 | +1.2 | Jan ✅ |
+| Bangkok (BKK) | cool, dry season | 75.0 | 73.3 | +1.7 | Jan ✅ |
 | Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.5 | 59.8 | +3.7 | Jan ✅ |
 | Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 66.8 | 63.1 | +3.7 | Aug ✅ |
-| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.0 | 71.7 | -0.7 | Jun ≈ |
-| New York (JFK) | late spring & crisp autumn | 72.1 | 66.6 | +5.5 | Aug ≈ |
+| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.1 | 71.7 | -0.7 | Jun ≈ |
+| New York (JFK) | late spring & crisp autumn | 72.1 | 66.6 | +5.4 | Aug ≈ |
 | Reykjavik (KEF) | the short Icelandic summer | 71.4 | 60.4 | +11.0 | Jul ✅ |
 | Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 75.0 | +0.4 | Jan ✗ |
 | Sydney (SYD) | late summer, autumn & spring | 76.9 | 72.9 | +4.0 | Feb ✅ |
@@ -31,8 +31,8 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 |---|---|---|---|---|
 | Amsterdam (AMS) | Sep | 66.9 | 70% | few holiday spikes |
 | Barcelona (BCN) | Aug | 68.3 | 80% | warm seas |
-| Bangkok (BKK) | Jan | 78.3 | 78% | good fares |
-| Paris (CDG) | Aug | 67.8 | 70% | good fares |
+| Bangkok (BKK) | Jan | 78.0 | 78% | good fares |
+| Paris (CDG) | Aug | 67.2 | 70% | clean air |
 | Cape Town (CPT) | Jan | 71.4 | 100% | mild weather |
 | Cancun (CUN) | Feb | 82.7 | 80% | good fares |
 | Bali (DPS) | Jul | 70.5 | 80% | few holiday spikes |
@@ -43,11 +43,11 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 | Hong Kong (HKG) | Nov | 70.9 | 80% | good fares |
 | Tokyo (HND) | Jun | 80.6 | 100% | few holiday spikes |
 | Honolulu (HNL) | Sep | 82.6 | 80% | good fares |
-| Istanbul (IST) | Sep | 73.7 | 80% | few holiday spikes |
+| Istanbul (IST) | Sep | 74.0 | 80% | few holiday spikes |
 | New York (JFK) | Aug | 84.6 | 100% | good fares |
 | Reykjavik (KEF) | Jul | 74.6 | 80% | few holiday spikes |
 | Los Angeles (LAX) | Sep | 81.6 | 80% | good fares |
-| London (LHR) | Sep | 67.9 | 70% | few holiday spikes |
+| London (LHR) | Sep | 67.8 | 70% | few holiday spikes |
 | Lisbon (LIS) | Jan | 82.0 | 100% | good fares |
 | Marrakesh (RAK) | Mar | 69.0 | 70% | good fares |
 | Singapore (SIN) | Sep | 80.6 | 80% | good fares |
