@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-16 03:13 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-16 17:35 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -15,12 +15,12 @@ An external check: for each destination, the model's monthly scores are compared
 | Destination | Recommended window | Rec. avg | Off-season avg | Margin | Peak month |
 |---|---|---:|---:|---:|---|
 | Bangkok (BKK) | cool, dry season | 75.0 | 73.3 | +1.7 | Jan ✅ |
-| Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.6 | 59.8 | +3.8 | Jan ✅ |
+| Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.5 | 59.6 | +3.8 | Jan ✅ |
 | Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 67.0 | 63.0 | +4.0 | Aug ✅ |
-| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.1 | 71.7 | -0.7 | Jun ≈ |
-| New York (JFK) | late spring & crisp autumn | 72.7 | 66.5 | +6.2 | Sep ✅ |
-| Reykjavik (KEF) | the short Icelandic summer | 71.4 | 60.4 | +11.0 | Jul ✅ |
-| Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 75.0 | +0.4 | Jan ✗ |
+| Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.0 | 71.7 | -0.7 | Jun ≈ |
+| New York (JFK) | late spring & crisp autumn | 72.7 | 66.4 | +6.3 | Sep ✅ |
+| Reykjavik (KEF) | the short Icelandic summer | 71.3 | 60.1 | +11.2 | Jul ✅ |
+| Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 74.9 | +0.5 | Jan ✗ |
 | Sydney (SYD) | late summer, autumn & spring | 76.9 | 72.9 | +4.0 | Feb ✅ |
 
 Where the model diverges it's explainable rather than random: Tokyo's peak lands in June because the weather-comfort formula weights mild temperature above the rainy-season precipitation penalty, and Lisbon skews to peak summer because the model optimizes weather comfort over the crowd-avoidance that drives the shoulder-season guidance. Both are documented limitations in the README, surfaced here by the validation rather than hidden by it.
@@ -30,9 +30,9 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 | Destination | Top month | Score | Confidence | Leading real signal |
 |---|---|---|---|---|
 | Amsterdam (AMS) | Sep | 66.9 | 70% | few holiday spikes |
-| Barcelona (BCN) | Aug | 68.3 | 80% | warm seas |
+| Barcelona (BCN) | Aug | 68.1 | 80% | warm seas |
 | Bangkok (BKK) | Jan | 78.0 | 78% | good fares |
-| Paris (CDG) | Aug | 66.8 | 70% | clean air |
+| Paris (CDG) | Sep | 66.8 | 70% | few holiday spikes |
 | Cape Town (CPT) | Jan | 71.7 | 100% | mild weather |
 | Cancun (CUN) | Feb | 82.7 | 80% | good fares |
 | Bali (DPS) | Jul | 70.5 | 80% | few holiday spikes |
@@ -40,16 +40,16 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 | Buenos Aires (EZE) | Nov | 79.9 | 70% | good fares |
 | Rome (FCO) | Sep | 74.3 | 80% | few holiday spikes |
 | Rio de Janeiro (GIG) | Aug | 71.7 | 80% | good fares |
-| Hong Kong (HKG) | Nov | 70.9 | 80% | good fares |
+| Hong Kong (HKG) | Nov | 70.6 | 80% | good fares |
 | Tokyo (HND) | Jun | 80.6 | 100% | few holiday spikes |
-| Honolulu (HNL) | Sep | 82.6 | 80% | good fares |
+| Honolulu (HNL) | Sep | 82.2 | 80% | good fares |
 | Istanbul (IST) | Sep | 74.0 | 80% | few holiday spikes |
 | New York (JFK) | Sep | 82.0 | 100% | good fares |
-| Reykjavik (KEF) | Jul | 74.6 | 80% | few holiday spikes |
+| Reykjavik (KEF) | Jul | 74.7 | 80% | few holiday spikes |
 | Los Angeles (LAX) | Sep | 81.6 | 80% | good fares |
-| London (LHR) | Sep | 67.8 | 70% | few holiday spikes |
-| Lisbon (LIS) | Jan | 82.0 | 100% | good fares |
-| Marrakesh (RAK) | Mar | 69.0 | 70% | good fares |
+| London (LHR) | Sep | 67.7 | 70% | few holiday spikes |
+| Lisbon (LIS) | Jan | 81.9 | 100% | good fares |
+| Marrakesh (RAK) | Mar | 68.9 | 70% | good fares |
 | Singapore (SIN) | Sep | 80.6 | 80% | good fares |
 | Sydney (SYD) | Feb | 84.9 | 100% | good fares |
 
