@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-23 14:41 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-24 14:49 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -15,8 +15,8 @@ An external check: for each destination, the model's monthly scores are compared
 | Destination | Recommended window | Rec. avg | Off-season avg | Margin | Peak month |
 |---|---|---:|---:|---:|---|
 | Bangkok (BKK) | cool, dry season | 74.9 | 73.5 | +1.4 | Jan ✅ |
-| Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.7 | 59.6 | +4.2 | Jan ✅ |
-| Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 67.2 | 61.7 | +5.6 | Aug ✅ |
+| Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.8 | 59.6 | +4.2 | Jan ✅ |
+| Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 67.3 | 61.7 | +5.6 | Aug ✅ |
 | Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.0 | 71.8 | -0.8 | Jun ≈ |
 | New York (JFK) | late spring & crisp autumn | 72.9 | 66.4 | +6.5 | Sep ✅ |
 | Reykjavik (KEF) | the short Icelandic summer | 71.4 | 60.2 | +11.2 | Jul ✅ |
@@ -29,23 +29,23 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 
 | Destination | Top month | Score | Confidence | Leading real signal |
 |---|---|---|---|---|
-| Amsterdam (AMS) | Sep | 66.9 | 70% | few holiday spikes |
+| Amsterdam (AMS) | Sep | 67.2 | 70% | few holiday spikes |
 | Barcelona (BCN) | Aug | 68.3 | 80% | warm seas |
 | Bangkok (BKK) | Jan | 78.0 | 78% | good fares |
 | Paris (CDG) | Sep | 67.3 | 70% | few holiday spikes |
-| Cape Town (CPT) | Jan | 73.3 | 100% | mild weather |
+| Cape Town (CPT) | Jan | 73.4 | 100% | mild weather |
 | Cancun (CUN) | Feb | 82.7 | 80% | good fares |
-| Bali (DPS) | Jul | 70.0 | 80% | few holiday spikes |
+| Bali (DPS) | Oct | 69.3 | 80% | good fares |
 | Dubai (DXB) | Jan | 49.4 | 68% | good fares |
 | Buenos Aires (EZE) | Nov | 79.9 | 70% | good fares |
 | Rome (FCO) | Sep | 74.2 | 80% | few holiday spikes |
 | Rio de Janeiro (GIG) | Aug | 71.7 | 80% | good fares |
 | Hong Kong (HKG) | Nov | 70.6 | 80% | good fares |
-| Tokyo (HND) | Jun | 80.6 | 100% | few holiday spikes |
+| Tokyo (HND) | Jun | 80.7 | 100% | few holiday spikes |
 | Honolulu (HNL) | Sep | 82.2 | 80% | good fares |
 | Istanbul (IST) | Sep | 74.0 | 80% | few holiday spikes |
 | New York (JFK) | Sep | 82.0 | 100% | good fares |
-| Reykjavik (KEF) | Jul | 75.0 | 80% | good fares |
+| Reykjavik (KEF) | Jul | 75.0 | 80% | few holiday spikes |
 | Los Angeles (LAX) | Sep | 81.6 | 80% | good fares |
 | London (LHR) | Sep | 67.7 | 70% | few holiday spikes |
 | Lisbon (LIS) | Jan | 81.9 | 100% | good fares |
@@ -87,5 +87,5 @@ Which signals are backed by real data vs. a neutral model default, per destinati
 
 Peak months should invert across the equator — Northern-Hemisphere destinations peaking in mid-year, Southern in the local (Dec–Feb) summer half.
 
-- **Northern**: 14/20 peak in the Apr–Sep half.
+- **Northern**: 13/20 peak in the Apr–Sep half.
 - **Southern**: 2/3 peak in the Oct–Apr half.
