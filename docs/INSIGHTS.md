@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-27 14:07 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-28 17:30 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -18,10 +18,10 @@ An external check: for each destination, the model's monthly scores are compared
 | Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.9 | 59.6 | +4.3 | Jan ✅ |
 | Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 67.3 | 61.7 | +5.6 | Aug ✅ |
 | Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.1 | 71.8 | -0.7 | Jun ≈ |
-| New York (JFK) | late spring & crisp autumn | 72.9 | 66.2 | +6.7 | Sep ✅ |
-| Reykjavik (KEF) | the short Icelandic summer | 71.4 | 60.2 | +11.2 | Jul ✅ |
+| New York (JFK) | late spring & crisp autumn | 72.8 | 66.2 | +6.6 | Sep ✅ |
+| Reykjavik (KEF) | the short Icelandic summer | 71.5 | 60.2 | +11.2 | Jul ✅ |
 | Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 74.9 | +0.6 | Jan ✗ |
-| Sydney (SYD) | late summer, autumn & spring | 77.3 | 72.7 | +4.6 | Feb ✅ |
+| Sydney (SYD) | late summer, autumn & spring | 77.4 | 72.8 | +4.6 | Feb ✅ |
 
 Where the model diverges it's explainable rather than random: Tokyo's peak lands in June because the weather-comfort formula weights mild temperature above the rainy-season precipitation penalty, and Lisbon skews to peak summer because the model optimizes weather comfort over the crowd-avoidance that drives the shoulder-season guidance. Both are documented limitations in the README, surfaced here by the validation rather than hidden by it.
 
@@ -29,29 +29,29 @@ Where the model diverges it's explainable rather than random: Tokyo's peak lands
 
 | Destination | Top month | Score | Confidence | Leading real signal |
 |---|---|---|---|---|
-| Amsterdam (AMS) | Sep | 67.2 | 70% | few holiday spikes |
+| Amsterdam (AMS) | Aug | 68.7 | 80% | few holiday spikes |
 | Barcelona (BCN) | Aug | 68.3 | 80% | warm seas |
 | Bangkok (BKK) | Jan | 77.9 | 78% | good fares |
-| Paris (CDG) | Sep | 67.6 | 70% | few holiday spikes |
-| Cape Town (CPT) | Jan | 74.1 | 100% | mild weather |
+| Paris (CDG) | Sep | 67.7 | 70% | few holiday spikes |
+| Cape Town (CPT) | Jan | 74.3 | 100% | mild weather |
 | Cancun (CUN) | Feb | 82.7 | 80% | good fares |
-| Bali (DPS) | Oct | 69.3 | 80% | good fares |
+| Bali (DPS) | Oct | 69.4 | 80% | good fares |
 | Dubai (DXB) | Jan | 49.4 | 68% | good fares |
 | Buenos Aires (EZE) | Nov | 79.9 | 70% | good fares |
-| Rome (FCO) | Sep | 74.2 | 80% | few holiday spikes |
+| Rome (FCO) | Sep | 74.3 | 80% | few holiday spikes |
 | Rio de Janeiro (GIG) | Aug | 71.7 | 80% | good fares |
 | Hong Kong (HKG) | Nov | 70.6 | 80% | good fares |
 | Tokyo (HND) | Jun | 80.6 | 100% | few holiday spikes |
 | Honolulu (HNL) | Sep | 82.2 | 80% | good fares |
 | Istanbul (IST) | Sep | 74.0 | 80% | few holiday spikes |
-| New York (JFK) | Sep | 82.0 | 100% | good fares |
-| Reykjavik (KEF) | Jul | 75.0 | 80% | good fares |
+| New York (JFK) | Sep | 81.9 | 100% | good fares |
+| Reykjavik (KEF) | Jul | 75.1 | 80% | good fares |
 | Los Angeles (LAX) | Sep | 81.6 | 80% | good fares |
 | London (LHR) | Sep | 67.7 | 70% | few holiday spikes |
 | Lisbon (LIS) | Jan | 81.9 | 100% | good fares |
 | Marrakesh (RAK) | Apr | 70.3 | 70% | good fares |
 | Singapore (SIN) | Sep | 80.6 | 80% | good fares |
-| Sydney (SYD) | Feb | 84.9 | 100% | good fares |
+| Sydney (SYD) | Feb | 85.0 | 100% | good fares |
 
 ## Signal coverage
 
@@ -59,7 +59,7 @@ Which signals are backed by real data vs. a neutral model default, per destinati
 
 | Destination | Weather | Demand | Price | Holiday | Air quality | Sea temp | Confidence |
 |---|---|---|---|---|---|---|---|
-| Amsterdam (AMS) | ● | ○ | ● | ● | ● | ○ | 70% |
+| Amsterdam (AMS) | ● | ○ | ● | ● | ● | ● | 80% |
 | Barcelona (BCN) | ● | ○ | ● | ● | ● | ● | 80% |
 | Bangkok (BKK) | ● | ● | ● | ○ | ● | ○ | 78% |
 | Paris (CDG) | ● | ○ | ● | ● | ● | ○ | 70% |
