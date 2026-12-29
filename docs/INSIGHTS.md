@@ -3,7 +3,7 @@
 <!-- GENERATED FILE — do not edit by hand. -->
 <!-- Regenerate with: uv run python -m report.insights -->
 
-_Auto-generated from `warehouse.duckdb` on 2026-12-28 17:30 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
+_Auto-generated from `warehouse.duckdb` on 2026-12-29 15:50 UTC, covering 23 destinations × 12 months. Numbers reflect whatever real data the warehouse currently holds (coverage varies by source — see the coverage table below)._
 
 ## Does the score match conventional wisdom?
 
@@ -18,7 +18,7 @@ An external check: for each destination, the model's monthly scores are compared
 | Cape Town (CPT) | Southern-Hemisphere summer & autumn | 63.9 | 59.6 | +4.3 | Jan ✅ |
 | Rio de Janeiro (GIG) | the dry Southern-Hemisphere winter | 67.3 | 61.7 | +5.6 | Aug ✅ |
 | Tokyo (HND) | cherry-blossom spring & autumn foliage | 71.1 | 71.8 | -0.7 | Jun ≈ |
-| New York (JFK) | late spring & crisp autumn | 72.8 | 66.2 | +6.6 | Sep ✅ |
+| New York (JFK) | late spring & crisp autumn | 72.9 | 66.2 | +6.7 | Sep ✅ |
 | Reykjavik (KEF) | the short Icelandic summer | 71.5 | 60.2 | +11.2 | Jul ✅ |
 | Lisbon (LIS) | spring & early-autumn shoulder season | 75.4 | 74.9 | +0.6 | Jan ✗ |
 | Sydney (SYD) | late summer, autumn & spring | 77.4 | 72.8 | +4.6 | Feb ✅ |
